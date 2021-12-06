@@ -14,7 +14,7 @@
 登录到 VPS 后, 下载编译好的版本.
 
 ```shell
-wget https://github.com/Sansui233/proxypool/releases/download/v0.6.1/proxypool-linux-amd64-v0.6.1.gz # 下载
+wget https://github.com/ssrlive/proxypool/releases/download/v0.6.1/proxypool-linux-amd64-v0.6.1.gz # 下载
 gzip -d proxypool-linux-amd64-v0.6.1.gz # 解压
 mv proxypool-linux-amd64-v0.6.1 proxypool #重命名
 chmod 755 proxypool # 赋予执行权限
@@ -23,8 +23,8 @@ chmod 755 proxypool # 赋予执行权限
 再自行下载配置文件 ( config.yaml 与 source.yaml ), 放在与 proxypool 相同目录下.
 
 ```shell
-wget https://raw.githubusercontent.com/Sansui233/proxypool/master/config/config.yaml
-wget https://raw.githubusercontent.com/Sansui233/proxypool/master/config/source.yaml
+wget https://raw.githubusercontent.com/ssrlive/proxypool/master/config/config.yaml
+wget https://raw.githubusercontent.com/ssrlive/proxypool/master/config/source.yaml
 ```
 
 在 config.yaml 中的 `port` 字段设置运行的端口, 留空为 `12580`. `source` 字段更改为 `./source.yaml`. **所有字段均可自行按需更改**.
